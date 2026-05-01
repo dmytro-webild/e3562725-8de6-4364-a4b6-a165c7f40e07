@@ -301,7 +301,7 @@ export default function LandingPage() {
       title="Frequently Asked Questions"
       description="Everything you need to know about our auth platform."
       faqsAnimation="slide-up"
-      imageSrc="http://img.b2bpic.net/free-vector/blue-login-form-template_23-2147722374.jpg"
+      imageSrc="http://img.b2bpic.net/free-vector/blue-login-form-template_23-2147722374.jpg?_wi=1"
     />
   </div>
 
@@ -314,7 +314,7 @@ export default function LandingPage() {
       tag="Get Started"
       title="Sign Up for AuthFlow"
       description="Build your first secure login flow today."
-      imageSrc="http://img.b2bpic.net/free-vector/blue-login-form-template_23-2147722374.jpg"
+      imageSrc="http://img.b2bpic.net/free-vector/blue-login-form-template_23-2147722374.jpg?_wi=2"
       mediaAnimation="slide-up"
     />
   </div>
